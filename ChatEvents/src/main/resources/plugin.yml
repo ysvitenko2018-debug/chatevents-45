@@ -1,0 +1,12 @@
+name: ChatEvents
+version: 1.0.0
+main: com.example.chatevents.ChatEventsPlugin
+api-version: '1.21'
+description: Автоматичні івенти в чаті (приклади та загадки)
+commands:
+  chatevent:
+    description: Керування івентами в чаті
+    usage: /chatevent <start [math|riddle]|stop|reload>
+permissions:
+  chatevents.admin:
+    default: op
